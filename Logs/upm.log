@@ -1,0 +1,30 @@
+[2026-12-16T18:12:15.668Z][INFO] Command-line: 'D:\\UNITY\\Unity Hub\\Editor\\6000.6.0f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 100 --ipc-path Unity-Upm-100 -l 2 --log-file D:\\UNITY\\project\\Basics/Logs/upm.log
+[2026-12-16T18:12:15.744Z][INFO] IPC server started (IPC path=Unity-Upm-100).
+[2026-12-16T18:12:15.745Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-100.
+[2026-12-16T18:12:19.690Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-16T18:12:20.307Z][INFO] project:list-packages --> 200 (618 ms)
+[2026-12-16T18:12:21.140Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-16T18:12:21.160Z][INFO] config:project:get-registries --> 200 (20 ms)
+[2026-12-16T18:12:21.198Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-16T18:12:21.533Z][INFO] project:list-packages --> 200 (335 ms)
+[2026-12-16T18:14:05.245Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-16T18:14:05.504Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-16T18:14:05.903Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-16T18:14:06.360Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-16T18:14:06.850Z][INFO] config:project:get-registries --> 200 (490 ms)
+[2026-12-16T18:14:08.458Z][INFO] project:list-packages --> 200 (2955 ms)
+[2026-12-16T18:14:08.504Z][INFO] project:list-packages --> 200 (3386 ms)
+[2026-12-16T18:14:08.760Z][INFO] project:list-packages --> 200 (2858 ms)
+[2026-12-16T18:14:21.000Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-16T18:14:22.177Z][INFO] project:list-packages --> 200 (1181 ms)
+[2026-12-16T18:14:32.333Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-16T18:14:37.297Z][INFO] project:list-packages --> 200 (4967 ms)
