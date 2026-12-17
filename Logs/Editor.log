@@ -503,3 +503,5 @@ GPU Resident Drawer created.
 [main 2026-12-17T09:50:26.277Z] [AgentHost:stderr] (node:17828) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
 (Use `Code --trace-deprecation ...` to show where the warning was created)
 
+[main 2026-12-17T09:50:51.327Z] update#setState checking for updates
+[main 2026-12-17T09:50:51.470Z] update#setState idle
