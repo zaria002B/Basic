@@ -14,11 +14,12 @@ public class PlayerMovement : MonoBehaviour
 
         if (Input.GetKey("d"))
         {
-            rb.AddForce(move_force * Time.deltaTime, 0, 0);
+            rb.AddForce(move_force * Time.deltaTime, 0, 0,);
         }
         if (Input.GetKey("a"))
         {
             rb.AddForce(-move_force * Time.deltaTime, 0, 0);
         }
+
     }
 }
