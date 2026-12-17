@@ -541,3 +541,1087 @@ System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
 
 (Filename: Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs Line: 620)
 
+FSR: Files: PlayerMovement.cs changed <a href="C:\Users\hp\AppData\Local\Temp\a4d5495c32064e50b5f3d7cb071ab48c.SourceCodeCombined.cs" line="1">(click here to debug [in bottom details pane])</a> - compilation (took 32441ms)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:Log (object)
+FastScriptReload.Editor.Compilation.DynamicAssemblyCompiler:Compile (System.Collections.Generic.List`1<string>,ImmersiveVRTools.Runtime.Common.UnityMainThreadDispatcher) (at Assets/FastScriptReload/Scripts/Editor/Compilation/DynamicAssemblyCompiler.cs:26)
+FastScriptReload.Editor.FastScriptReloadManager/<>c__DisplayClass66_0:<TriggerReloadForChangedFiles>b__1 () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs:572)
+System.Threading.Tasks.Task:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/FastScriptReload/Scripts/Editor/Compilation/DynamicAssemblyCompiler.cs Line: 26)
+
+FSR: FSR: Unable to find existing type for: 'PlayerMovement__Patched_+<>c', this is not an issue if you added new type. <color=orange>If it's an existing type please do a full domain-reload - one of optimisations is to cache existing types for later lookup on first call.</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogWarning (object)
+FastScriptReload.Runtime.AssemblyChangesLoader:DynamicallyUpdateMethodsForCreatedAssembly (System.Reflection.Assembly,FastScriptReload.Runtime.AssemblyChangesLoaderEditorOptionsNeededInBuild) (at Assets/FastScriptReload/Scripts/Runtime/AssemblyChangesLoader.cs:124)
+FastScriptReload.Editor.FastScriptReloadManager/<>c__DisplayClass66_0:<TriggerReloadForChangedFiles>b__1 () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs:582)
+System.Threading.Tasks.Task:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/FastScriptReload/Scripts/Runtime/AssemblyChangesLoader.cs Line: 124)
+
+FSR: Hot-reload completed (took 28ms)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:Log (object)
+FastScriptReload.Runtime.AssemblyChangesLoader:DynamicallyUpdateMethodsForCreatedAssembly (System.Reflection.Assembly,FastScriptReload.Runtime.AssemblyChangesLoaderEditorOptionsNeededInBuild) (at Assets/FastScriptReload/Scripts/Runtime/AssemblyChangesLoader.cs:130)
+FastScriptReload.Editor.FastScriptReloadManager/<>c__DisplayClass66_0:<TriggerReloadForChangedFiles>b__1 () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs:582)
+System.Threading.Tasks.Task:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/FastScriptReload/Scripts/Runtime/AssemblyChangesLoader.cs Line: 130)
+
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Starting: D:\UNITY\Unity Hub\Editor\6000.6.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/UNITY/project/Basics
+Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.ExitCode: 0 Duration: 8s272ms
+[767/989    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[981/989    3s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[982/989    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[983/989    3s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 148 defines and 373 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[984/989    4s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 150 defines and 351 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[985/989    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[986/989    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[987/989    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[988/989    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (8.14 seconds), 9 items updated, 989 evaluated
+Reloading assemblies after forced synchronous recompile.
+Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Begin MonoManager ReloadAssembly
+GPU Resident Drawer disposed.
+Total cache size 268372468
+Total cache size after purge 268372468, took 00:00:02.3796854
+Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Refreshing native plugins compatible for Editor in 138.18 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Refreshing native plugins compatible for Editor in 4.31 ms, found 4 plugins.
+FSR: Fast Script Reload - asset auto refresh enabled - full reload will be triggered unless editor preference adjusted - see documentation for more details.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogWarning (object)
+FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer:EnsureUserAwareOfAutoRefresh () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadWelcomeScreen.cs:983)
+FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer:InitCommon () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadWelcomeScreen.cs:957)
+FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer:.cctor () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadWelcomeScreen.cs:939)
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+(Filename: Assets/FastScriptReload/Scripts/Editor/FastScriptReloadWelcomeScreen.cs Line: 983)
+
+System.ArgumentException: Text on buttons must be less than 64 characters long.
+Parameter name: defaultButtonText
+  at UnityEditor.EditorDialog.ThrowIfButtonTextIsInvalid (System.String buttonText, System.String parameterName) [0x0001e] in <2194b77af8ea43e69caba13ba778a69a>:0 
+  at UnityEditor.EditorDialog.DisplayComplexDecisionDialog (System.String titleText, System.String messageText, System.String defaultButtonText, System.String altButtonText, System.String cancelButtonText, UnityEditor.DialogIconType iconType) [0x00006] in <2194b77af8ea43e69caba13ba778a69a>:0 
+  at UnityEditor.EditorUtility.DisplayDialogComplex (System.String title, System.String message, System.String ok, System.String cancel, System.String alt) [0x00000] in <2194b77af8ea43e69caba13ba778a69a>:0 
+  at FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer.EnsureUserAwareOfAutoRefresh () [0x00049] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\FastScriptReloadWelcomeScreen.cs:988 
+  at FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer.InitCommon () [0x00005] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\FastScriptReloadWelcomeScreen.cs:957 
+  at FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer..cctor () [0x0004a] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\FastScriptReloadWelcomeScreen.cs:939 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  7.307 seconds
+Domain Reload Profiling: 15374ms
+	BeginReloadAssembly (4839ms)
+		ExecutionOrderSort (12ms)
+		DisableScriptedObjects (1191ms)
+		CreateAndSetChildDomain (2061ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (46ms)
+	initialDomainReloadingComplete (634ms)
+	LoadAllAssembliesAndSetupDomain (2506ms)
+		LoadAssemblies (1993ms)
+		TypeCache.Refresh (64ms)
+			TypeCache.ScanAssembly (4ms)
+		AnalyzeDomain (844ms)
+			BuildScriptInfoCaches (789ms)
+			ResolveRequiredComponents (33ms)
+	FinalizeReload (7310ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (7ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (865ms)
+			ProcessInitializeOnLoadAttributes (2688ms)
+			ProcessInitializeOnLoadMethodAttributes (229ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (5ms)
+		AwakeInstancesAfterBackupRestoration (2139ms)
+Refreshing native plugins compatible for Editor in 3.14 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=87429643cb995184cb6fa8b716a01614): Total: 27.815 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=9135 ms
+		Asset DB Callback time: managed=400 ms, native=218 ms
+		Scripting: domain reloads=1, domain reload time=8404 ms, compile time=9655 ms, other=0 ms
+		Project Asset Count: scripts=1406, non-scripts=2336
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.428ms
+	InvokePackagesCallback: 41.482ms
+	ApplyChangesToAssetFolders: 4.479ms
+	Scan: 409.584ms
+	Collect global state as custom dependencies: 39.147ms
+	OnSourceAssetsModified: 13.126ms
+	CategorizeScriptCompilationAssets: 1.444ms
+	ProcessAssetsWithTransientArtifactChanges: 28.199ms
+	CategorizeAssets: 709.245ms
+	CompileScripts: 9654.838ms
+	ImportOutOfDateAssets: 7489.724ms (7468.603ms without children)
+		CollectScriptTypesHashes: 37.165ms
+		ReloadNativeAssets: 2.668ms
+		UnloadImportedAssets: 9.325ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.325ms
+		ImportSchedulerStart: 6.690ms
+	PostProcessAllAssets: 397.652ms
+		PostProcessCallbackCreateDeferredMaterials 2.091ms
+		XRBuildSystem.XRAssetImported 0.576ms
+		ShaderAssetModifiedCallback 0.452ms
+		VCAutoAddAssetPostprocess 0.293ms
+		RaytracingShaderImportPostprocess 0.250ms
+		WindowTitlePostprocess 0.245ms
+		Canvas.OnAllAssetImport 0.204ms
+		PostprocessAssetsUpdateCachedIcon 0.080ms
+		MonoPostProcessAllAssets: 388.922ms
+			AssetPostprocessor.OnPostprocessAllAssets 172.240ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 66.674ms
+			SyncVS.PostprocessSyncProject 25.889ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 21.750ms
+			AssetChangedListener.OnPostprocessAllAssets 18.657ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 6.003ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 5.918ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 5.400ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 4.671ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.604ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 2.453ms
+			MaterialPostprocessor.OnPostprocessAllAssets 2.354ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.912ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.894ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.807ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.492ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.421ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.416ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.107ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 1.102ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 1.087ms
+			AssetEvents.OnPostprocessAllAssets 0.949ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.948ms
+			PostProcessor.OnPostprocessAllAssets 0.936ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.799ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.678ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.598ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.568ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.546ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.483ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.477ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.402ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.351ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.304ms
+	PostAssetChangesProfiler: 170.337ms
+	GatherAllCurrentPrimaryImportResultRevisions: 7.559ms
+	UnloadStreamsBegin: 55.273ms
+	PersistCurrentRevisions: 0.219ms
+	GenerateScriptTypeHashes: 23.839ms
+	GenerateScriptTypeSerializationHashes: 38.363ms
+	Untracked: 8668.318ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+GPU Resident Drawer created.
+Asset Pipeline Refresh (id=8214abb3ea732b448ba75dace8d00360): Total: 0.046 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            17.378 ms
+	Integration:            104.929 ms
+	Integration of assets:  0.033 ms
+	Thread Wait Time:       0.001 ms
+	Total Operation Time:   122.342 ms
+Unloading 39 unused Assets / (10.0 KB). Loaded Objects now: 9002.
+Memory consumption went from 0.65 GB to 0.65 GB.
+Total: 73.510700 ms (FindLiveObjects: 1.225900 ms CreateObjectMapping: 1.100200 ms MarkObjects: 63.874200 ms  DeleteObjects: 7.022900 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+GPU Resident Drawer created.
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Starting: D:\UNITY\Unity Hub\Editor\6000.6.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/UNITY/project/Basics
+Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.ExitCode: 0 Duration: 9s88ms
+[767/989    3s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[981/989    4s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[983/989    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 150 defines and 351 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[984/989    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[985/989    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 148 defines and 373 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[987/989    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (8.52 seconds), 6 items updated, 989 evaluated
+Reloading assemblies after forced synchronous recompile.
+Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Begin MonoManager ReloadAssembly
+Total cache size 268372468
+Total cache size after purge 268372468, took 00:00:01.7316791
+GPU Resident Drawer disposed.
+FSR: Files: PlayerMovement.cs changed <a href="C:\Users\hp\AppData\Local\Temp\803a16d2456a427d8a297e79e9b6ff61.SourceCodeCombined.cs" line="1">(click here to debug [in bottom details pane])</a> - compilation (took 15983ms)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:Log (object)
+FastScriptReload.Editor.Compilation.DynamicAssemblyCompiler:Compile (System.Collections.Generic.List`1<string>,ImmersiveVRTools.Runtime.Common.UnityMainThreadDispatcher) (at Assets/FastScriptReload/Scripts/Editor/Compilation/DynamicAssemblyCompiler.cs:26)
+FastScriptReload.Editor.FastScriptReloadManager/<>c__DisplayClass66_0:<TriggerReloadForChangedFiles>b__1 () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs:572)
+System.Threading.Tasks.Task:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/FastScriptReload/Scripts/Editor/Compilation/DynamicAssemblyCompiler.cs Line: 26)
+
+FSR: Hot-reload completed (took 25ms)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:Log (object)
+FastScriptReload.Runtime.AssemblyChangesLoader:DynamicallyUpdateMethodsForCreatedAssembly (System.Reflection.Assembly,FastScriptReload.Runtime.AssemblyChangesLoaderEditorOptionsNeededInBuild) (at Assets/FastScriptReload/Scripts/Runtime/AssemblyChangesLoader.cs:130)
+FastScriptReload.Editor.FastScriptReloadManager/<>c__DisplayClass66_0:<TriggerReloadForChangedFiles>b__1 () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs:582)
+System.Threading.Tasks.Task:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/FastScriptReload/Scripts/Runtime/AssemblyChangesLoader.cs Line: 130)
+
+Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Refreshing native plugins compatible for Editor in 10.34 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Refreshing native plugins compatible for Editor in 3.08 ms, found 4 plugins.
+FSR: Fast Script Reload - asset auto refresh enabled - full reload will be triggered unless editor preference adjusted - see documentation for more details.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogWarning (object)
+FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer:EnsureUserAwareOfAutoRefresh () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadWelcomeScreen.cs:983)
+FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer:InitCommon () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadWelcomeScreen.cs:957)
+FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer:.cctor () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadWelcomeScreen.cs:939)
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+(Filename: Assets/FastScriptReload/Scripts/Editor/FastScriptReloadWelcomeScreen.cs Line: 983)
+
+System.ArgumentException: Text on buttons must be less than 64 characters long.
+Parameter name: defaultButtonText
+  at UnityEditor.EditorDialog.ThrowIfButtonTextIsInvalid (System.String buttonText, System.String parameterName) [0x0001e] in <2194b77af8ea43e69caba13ba778a69a>:0 
+  at UnityEditor.EditorDialog.DisplayComplexDecisionDialog (System.String titleText, System.String messageText, System.String defaultButtonText, System.String altButtonText, System.String cancelButtonText, UnityEditor.DialogIconType iconType) [0x00006] in <2194b77af8ea43e69caba13ba778a69a>:0 
+  at UnityEditor.EditorUtility.DisplayDialogComplex (System.String title, System.String message, System.String ok, System.String cancel, System.String alt) [0x00000] in <2194b77af8ea43e69caba13ba778a69a>:0 
+  at FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer.EnsureUserAwareOfAutoRefresh () [0x00049] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\FastScriptReloadWelcomeScreen.cs:988 
+  at FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer.InitCommon () [0x00005] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\FastScriptReloadWelcomeScreen.cs:957 
+  at FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer..cctor () [0x0004a] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\FastScriptReloadWelcomeScreen.cs:939 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  5.861 seconds
+Domain Reload Profiling: 12921ms
+	BeginReloadAssembly (4866ms)
+		ExecutionOrderSort (9ms)
+		DisableScriptedObjects (1336ms)
+		ReleaseScriptingObjects (4ms)
+		CreateAndSetChildDomain (2127ms)
+	RebuildCommonClasses (50ms)
+	RebuildNativeTypeToScriptingClass (61ms)
+	initialDomainReloadingComplete (361ms)
+	LoadAllAssembliesAndSetupDomain (1719ms)
+		LoadAssemblies (855ms)
+		TypeCache.Refresh (58ms)
+		AnalyzeDomain (919ms)
+			BuildScriptInfoCaches (856ms)
+			ResolveRequiredComponents (42ms)
+	FinalizeReload (5864ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (1024ms)
+			ProcessInitializeOnLoadAttributes (1703ms)
+			ProcessInitializeOnLoadMethodAttributes (212ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (5ms)
+		AwakeInstancesAfterBackupRestoration (1604ms)
+Refreshing native plugins compatible for Editor in 3.59 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=0093c534f6045044a923f1e3aa40c966): Total: 27.250 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=7049 ms
+		Asset DB Callback time: managed=208 ms, native=17 ms
+		Scripting: domain reloads=1, domain reload time=7549 ms, compile time=12425 ms, other=0 ms
+		Project Asset Count: scripts=1406, non-scripts=2336
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.406ms
+	InvokePackagesCallback: 9.690ms
+	ApplyChangesToAssetFolders: 3.229ms
+	Scan: 123.335ms
+	Collect global state as custom dependencies: 41.434ms
+	OnSourceAssetsModified: 10.271ms
+	CategorizeScriptCompilationAssets: 1.531ms
+	ProcessAssetsWithTransientArtifactChanges: 27.133ms
+	CategorizeAssets: 513.092ms
+	CompileScripts: 12425.293ms
+	ImportOutOfDateAssets: 5902.044ms (5895.742ms without children)
+		CollectScriptTypesHashes: 31.145ms
+		ReloadNativeAssets: 1.874ms
+		UnloadImportedAssets: 0.673ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.686ms
+		ImportSchedulerStart: 1.898ms
+	PostProcessAllAssets: 205.001ms
+		PostProcessCallbackCreateDeferredMaterials 0.905ms
+		VCAutoAddAssetPostprocess 0.825ms
+		XRBuildSystem.XRAssetImported 0.572ms
+		PostprocessAssetsUpdateCachedIcon 0.061ms
+		ShaderAssetModifiedCallback 0.055ms
+		MonoPostProcessAllAssets: 199.829ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 48.237ms
+			SyncVS.PostprocessSyncProject 22.823ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 20.987ms
+			AssetChangedListener.OnPostprocessAllAssets 19.079ms
+			AssetPostprocessor.OnPostprocessAllAssets 11.925ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 6.663ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 6.171ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 5.580ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 4.611ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 3.301ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 2.426ms
+			MaterialPostprocessor.OnPostprocessAllAssets 2.138ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.867ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.577ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.498ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.299ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.292ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.036ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.917ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.817ms
+			PostProcessor.OnPostprocessAllAssets 0.787ms
+			AssetEvents.OnPostprocessAllAssets 0.786ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.633ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.625ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.609ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.544ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.500ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.454ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.450ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.434ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.395ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.345ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.269ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.200ms
+	PostAssetChangesProfiler: 7.661ms
+	GatherAllCurrentPrimaryImportResultRevisions: 3.587ms
+	UnloadStreamsBegin: 1.680ms
+	PersistCurrentRevisions: 0.168ms
+	GenerateScriptTypeHashes: 4.531ms
+	GenerateScriptTypeSerializationHashes: 7.281ms
+	Untracked: 7870.716ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            34.730 ms
+	Integration:            105.054 ms
+	Integration of assets:  0.066 ms
+	Thread Wait Time:       -0.029 ms
+	Total Operation Time:   139.822 ms
+Unloading 14 unused Assets / (0.8 KB). Loaded Objects now: 9045.
+Memory consumption went from 0.65 GB to 0.65 GB.
+Total: 126.169600 ms (FindLiveObjects: 2.214600 ms CreateObjectMapping: 1.978500 ms MarkObjects: 120.466300 ms  DeleteObjects: 1.117600 ms)
+
+GPU Resident Drawer created.
+[Licensing::Client] Successfully resolved entitlement details
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+AssetDatabase: script compilation time: 0.050878s
+Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Starting: D:\UNITY\Unity Hub\Editor\6000.6.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/UNITY/project/Basics
+FSR: Compilation error: temporary files were not removed so they can be inspected: 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogError (object)
+FastScriptReload.Editor.Compilation.DotnetExeDynamicCompilation:Compile (System.Collections.Generic.List`1<string>,ImmersiveVRTools.Runtime.Common.UnityMainThreadDispatcher) (at Assets/FastScriptReload/Scripts/Editor/Compilation/DotnetExeCompilator.cs:123)
+FastScriptReload.Editor.Compilation.DynamicAssemblyCompiler:Compile (System.Collections.Generic.List`1<string>,ImmersiveVRTools.Runtime.Common.UnityMainThreadDispatcher) (at Assets/FastScriptReload/Scripts/Editor/Compilation/DynamicAssemblyCompiler.cs:23)
+FastScriptReload.Editor.FastScriptReloadManager/<>c__DisplayClass66_0:<TriggerReloadForChangedFiles>b__1 () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs:572)
+System.Threading.Tasks.Task:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/FastScriptReload/Scripts/Editor/Compilation/DotnetExeCompilator.cs Line: 123)
+
+FSR: Error when updating files: 'PlayerMovement.cs', FastScriptReload.Editor.Compilation.HotReloadCompilationException: Object reference not set to an instance of an object ---> System.NullReferenceException: Object reference not set to an instance of an object
+  at System.Collections.Generic.Dictionary`2[TKey,TValue].TryInsert (TKey key, TValue value, System.Collections.Generic.InsertionBehavior behavior) [0x00111] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 
+  at System.Collections.Generic.Dictionary`2[TKey,TValue].set_Item (TKey key, TValue value) [0x00000] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 
+  at FastScriptReload.Scripts.Runtime.TemporaryNewFieldValues.RegisterNewFields (System.Type existingType, System.Collections.Generic.Dictionary`2[TKey,TValue] fieldNameToGenerateDefaultValueFn, System.Collections.Generic.Dictionary`2[TKey,TValue] fieldNameToGetTypeFn) [0x00000] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Runtime\TemporaryNewFieldValues.cs:27 
+  at FastScriptReload.Editor.Compilation.DynamicCompilationBase+<>c.<CreateSourceCodeCombinedContents>b__9_5 (System.Collections.Generic.KeyValuePair`2[TKey,TValue] t) [0x00074] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\Compilation\DynamicCompilationBase.cs:147 
+  at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] keySelector, System.Func`2[T,TResult] elementSelector, System.Collections.Generic.IEqualityComparer`1[T] comparer) [0x00096] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] keySelector, System.Func`2[T,TResult] elementSelector) [0x00000] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at FastScriptReload.Editor.Compilation.DynamicCompilationBase+<>c__DisplayClass9_0.<CreateSourceCodeCombinedContents>b__3 (Microsoft.CodeAnalysis.SyntaxTree tree) [0x00084] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\Compilation\DynamicCompilationBase.cs:131 
+  at System.Linq.Enumerable+SelectListIterator`2[TSource,TResult].ToList () [0x0002a] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at System.Linq.Enumerable.ToList[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x0001f] in <f1b392d8fe224ca2b1f9fab1000b77eb>:0 
+  at FastScriptReload.Editor.Compilation.DynamicCompilationBase.CreateSourceCodeCombinedContents (System.Collections.Generic.List`1[T] sourceCodeFiles, System.Collections.Generic.List`1[T] definedPreprocessorSymbols) [0x000b2] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\Compilation\DynamicCompilationBase.cs:111 
+  at FastScriptReload.Editor.Compilation.DotnetExeDynamicCompilation.Compile (System.Collections.Generic.List`1[T] filePathsWithSourceCode, ImmersiveVRTools.Runtime.Common.UnityMainThreadDispatcher unityMainThreadDispatcher) [0x0009e] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\Compilation\DotnetExeCompilator.cs:87 
+   --- End of inner exception stack trace ---
+  at FastScriptReload.Editor.Compilation.DotnetExeDynamicCompilation.Compile (System.Collections.Generic.List`1[T] filePathsWithSourceCode, ImmersiveVRTools.Runtime.Common.UnityMainThreadDispatcher unityMainThreadDispatcher) [0x001d9] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\Compilation\DotnetExeCompilator.cs:158 
+  at FastScriptReload.Editor.Compilation.DynamicAssemblyCompiler.Compile (System.Collections.Generic.List`1[T] filePathsWithSourceCode, ImmersiveVRTools.Runtime.Common.UnityMainThreadDispatcher unityMainThreadDispatcher) [0x0000c] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\Compilation\DynamicAssemblyCompiler.cs:23 
+  at FastScriptReload.Editor.FastScriptReloadManager+<>c__DisplayClass66_0.<TriggerReloadForChangedFiles>b__1 () [0x0005c] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\FastScriptReloadManager.cs:572 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogError (object)
+FastScriptReload.Editor.FastScriptReloadManager/<>c__DisplayClass66_0:<TriggerReloadForChangedFiles>b__1 () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs:620)
+System.Threading.Tasks.Task:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs Line: 620)
+
+Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.FSR: Files: PlayerMovement.cs changed <a href="C:\Users\hp\AppData\Local\Temp\4f67e53362b44f9ebf1b3768ebc15e12.SourceCodeCombined.cs" line="1">(click here to debug [in bottom details pane])</a> - compilation (took 16949ms)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:Log (object)
+FastScriptReload.Editor.Compilation.DynamicAssemblyCompiler:Compile (System.Collections.Generic.List`1<string>,ImmersiveVRTools.Runtime.Common.UnityMainThreadDispatcher) (at Assets/FastScriptReload/Scripts/Editor/Compilation/DynamicAssemblyCompiler.cs:26)
+FastScriptReload.Editor.FastScriptReloadManager/<>c__DisplayClass66_0:<TriggerReloadForChangedFiles>b__1 () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs:572)
+System.Threading.Tasks.Task:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/FastScriptReload/Scripts/Editor/Compilation/DynamicAssemblyCompiler.cs Line: 26)
+
+FSR: Hot-reload completed (took 21ms)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:Log (object)
+FastScriptReload.Runtime.AssemblyChangesLoader:DynamicallyUpdateMethodsForCreatedAssembly (System.Reflection.Assembly,FastScriptReload.Runtime.AssemblyChangesLoaderEditorOptionsNeededInBuild) (at Assets/FastScriptReload/Scripts/Runtime/AssemblyChangesLoader.cs:130)
+FastScriptReload.Editor.FastScriptReloadManager/<>c__DisplayClass66_0:<TriggerReloadForChangedFiles>b__1 () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs:582)
+System.Threading.Tasks.Task:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/FastScriptReload/Scripts/Runtime/AssemblyChangesLoader.cs Line: 130)
+
+ExitCode: 0 Duration: 3s741ms
+[767/989    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[981/989    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[983/989    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 150 defines and 351 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[984/989    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[985/989    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[986/989    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 148 defines and 373 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+*** Tundra build success (3.50 seconds), 6 items updated, 989 evaluated
+Reloading assemblies after forced synchronous recompile.
+Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Begin MonoManager ReloadAssembly
+Total cache size 268372468
+Total cache size after purge 268372468, took 00:00:01.2815148
+GPU Resident Drawer disposed.
+Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Refreshing native plugins compatible for Editor in 16.01 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Refreshing native plugins compatible for Editor in 4.02 ms, found 4 plugins.
+FSR: Fast Script Reload - asset auto refresh enabled - full reload will be triggered unless editor preference adjusted - see documentation for more details.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogWarning (object)
+FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer:EnsureUserAwareOfAutoRefresh () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadWelcomeScreen.cs:983)
+FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer:InitCommon () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadWelcomeScreen.cs:957)
+FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer:.cctor () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadWelcomeScreen.cs:939)
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+(Filename: Assets/FastScriptReload/Scripts/Editor/FastScriptReloadWelcomeScreen.cs Line: 983)
+
+System.ArgumentException: Text on buttons must be less than 64 characters long.
+Parameter name: defaultButtonText
+  at UnityEditor.EditorDialog.ThrowIfButtonTextIsInvalid (System.String buttonText, System.String parameterName) [0x0001e] in <2194b77af8ea43e69caba13ba778a69a>:0 
+  at UnityEditor.EditorDialog.DisplayComplexDecisionDialog (System.String titleText, System.String messageText, System.String defaultButtonText, System.String altButtonText, System.String cancelButtonText, UnityEditor.DialogIconType iconType) [0x00006] in <2194b77af8ea43e69caba13ba778a69a>:0 
+  at UnityEditor.EditorUtility.DisplayDialogComplex (System.String title, System.String message, System.String ok, System.String cancel, System.String alt) [0x00000] in <2194b77af8ea43e69caba13ba778a69a>:0 
+  at FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer.EnsureUserAwareOfAutoRefresh () [0x00049] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\FastScriptReloadWelcomeScreen.cs:988 
+  at FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer.InitCommon () [0x00005] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\FastScriptReloadWelcomeScreen.cs:957 
+  at FastScriptReload.Editor.FastScriptReloadWelcomeScreenInitializer..cctor () [0x0004a] in D:\UNITY\project\Basics\Assets\FastScriptReload\Scripts\Editor\FastScriptReloadWelcomeScreen.cs:939 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  6.003 seconds
+Domain Reload Profiling: 11333ms
+	BeginReloadAssembly (3186ms)
+		ExecutionOrderSort (5ms)
+		DisableScriptedObjects (856ms)
+		ReleaseScriptingObjects (3ms)
+		CreateAndSetChildDomain (1419ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (48ms)
+	initialDomainReloadingComplete (316ms)
+	LoadAllAssembliesAndSetupDomain (1739ms)
+		LoadAssemblies (763ms)
+		TypeCache.Refresh (62ms)
+			TypeCache.ScanAssembly (3ms)
+		AnalyzeDomain (884ms)
+			BuildScriptInfoCaches (839ms)
+			ResolveRequiredComponents (29ms)
+	FinalizeReload (6006ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (927ms)
+			ProcessInitializeOnLoadAttributes (1857ms)
+			ProcessInitializeOnLoadMethodAttributes (263ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (5ms)
+		AwakeInstancesAfterBackupRestoration (1681ms)
+Refreshing native plugins compatible for Editor in 2.76 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=59ad8577fb831bc438ce28334a79b6bc): Total: 29.301 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=7224 ms
+		Asset DB Callback time: managed=182 ms, native=22 ms
+		Scripting: domain reloads=1, domain reload time=5688 ms, compile time=16181 ms, other=0 ms
+		Project Asset Count: scripts=1406, non-scripts=2336
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 8.120ms
+	ApplyChangesToAssetFolders: 3.294ms
+	Scan: 102.769ms
+	Collect global state as custom dependencies: 32.459ms
+	OnSourceAssetsModified: 14.401ms
+	CategorizeScriptCompilationAssets: 0.978ms
+	ProcessAssetsWithTransientArtifactChanges: 30.507ms
+	CategorizeAssets: 688.758ms
+	CompileScripts: 16181.401ms
+	ImportOutOfDateAssets: 6048.474ms (6040.574ms without children)
+		CollectScriptTypesHashes: 21.913ms
+		ReloadNativeAssets: 2.118ms
+		UnloadImportedAssets: 0.681ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.671ms
+		ImportSchedulerStart: 3.295ms
+	PostProcessAllAssets: 179.709ms
+		PostProcessCallbackCreateDeferredMaterials 2.117ms
+		ShaderAssetModifiedCallback 0.972ms
+		VCAutoAddAssetPostprocess 0.837ms
+		XRBuildSystem.XRAssetImported 0.415ms
+		RaytracingShaderImportPostprocess 0.265ms
+		WindowTitlePostprocess 0.205ms
+		AssemblyValidation.PostprocessAllAssets 0.197ms
+		Canvas.OnAllAssetImport 0.194ms
+		PostprocessAssetsUpdateCachedIcon 0.071ms
+		MonoPostProcessAllAssets: 170.139ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 40.766ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 19.718ms
+			SyncVS.PostprocessSyncProject 17.913ms
+			AssetChangedListener.OnPostprocessAllAssets 13.531ms
+			AssetPostprocessor.OnPostprocessAllAssets 10.684ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 6.227ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.933ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.780ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 3.525ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.413ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.817ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.648ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.556ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.544ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.475ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.391ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.112ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.087ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.968ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.884ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.822ms
+			PostProcessor.OnPostprocessAllAssets 0.791ms
+			AssetEvents.OnPostprocessAllAssets 0.708ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.625ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.604ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.562ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.560ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.506ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.468ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.445ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.387ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.384ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.276ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.247ms
+	PostAssetChangesProfiler: 8.829ms
+	GatherAllCurrentPrimaryImportResultRevisions: 4.671ms
+	UnloadStreamsBegin: 0.083ms
+	PersistCurrentRevisions: 0.166ms
+	GenerateScriptTypeHashes: 4.660ms
+	GenerateScriptTypeSerializationHashes: 7.501ms
+	Untracked: 5902.602ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+GPU Resident Drawer created.
+
+Asset Pipeline Refresh (id=43b0bcfe430ae3141b6daf327ec2a267): Total: 0.310 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=293 ms
+		Asset DB Callback time: managed=0 ms, native=9 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1406, non-scripts=2336
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.423ms
+	InvokePackagesCallback: 8.756ms
+	ApplyChangesToAssetFolders: 6.871ms
+	Scan: 238.093ms
+	Collect global state as custom dependencies: 6.446ms
+	GatherAllCurrentPrimaryImportResultRevisions: 13.160ms
+	UnloadStreamsBegin: 0.512ms
+	UnloadStreamsEnd: 0.315ms
+	Untracked: 34.471ms
+
+FSR: Files: PlayerMovement.cs changed <a href="C:\Users\hp\AppData\Local\Temp\2e0bcb6f85b841fc9a735d9bb1abdda3.SourceCodeCombined.cs" line="1">(click here to debug [in bottom details pane])</a> - compilation (took 11113ms)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:Log (object)
+FastScriptReload.Editor.Compilation.DynamicAssemblyCompiler:Compile (System.Collections.Generic.List`1<string>,ImmersiveVRTools.Runtime.Common.UnityMainThreadDispatcher) (at Assets/FastScriptReload/Scripts/Editor/Compilation/DynamicAssemblyCompiler.cs:26)
+FastScriptReload.Editor.FastScriptReloadManager/<>c__DisplayClass66_0:<TriggerReloadForChangedFiles>b__1 () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs:572)
+System.Threading.Tasks.Task:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/FastScriptReload/Scripts/Editor/Compilation/DynamicAssemblyCompiler.cs Line: 26)
+
+FSR: Hot-reload completed (took 17ms)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:LogInternal (UnityEngine.LogType,object)
+ImmersiveVrToolsCommon.Runtime.Logging.LoggerScoped:Log (object)
+FastScriptReload.Runtime.AssemblyChangesLoader:DynamicallyUpdateMethodsForCreatedAssembly (System.Reflection.Assembly,FastScriptReload.Runtime.AssemblyChangesLoaderEditorOptionsNeededInBuild) (at Assets/FastScriptReload/Scripts/Runtime/AssemblyChangesLoader.cs:130)
+FastScriptReload.Editor.FastScriptReloadManager/<>c__DisplayClass66_0:<TriggerReloadForChangedFiles>b__1 () (at Assets/FastScriptReload/Scripts/Editor/FastScriptReloadManager.cs:582)
+System.Threading.Tasks.Task:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/FastScriptReload/Scripts/Runtime/AssemblyChangesLoader.cs Line: 130)
+
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+BAAMM!!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlayerCollision:OnCollisionEnter (UnityEngine.Collision) (at Assets/scripts/PlayerCollision.cs:11)
+UnityEngine.Physics:SendOnCollisionEnter (UnityEngine.Component,UnityEngine.Collision)
+UnityEngine.Physics:ReportContacts (Unity.Collections.NativeArray`1/ReadOnly<UnityEngine.ContactPairHeader>)
+UnityEngine.Physics:OnSceneContact (UnityEngine.PhysicsScene,intptr,int)
+
+(Filename: Assets/scripts/PlayerCollision.cs Line: 11)
+
+GPU Resident Drawer disposed.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            17.633 ms
+	Integration:            85.793 ms
+	Integration of assets:  0.030 ms
+	Thread Wait Time:       -0.004 ms
+	Total Operation Time:   103.452 ms
+Unloading 14 unused Assets / (3.1 KB). Loaded Objects now: 9041.
+Memory consumption went from 0.67 GB to 0.67 GB.
+Total: 103.842500 ms (FindLiveObjects: 1.441500 ms CreateObjectMapping: 1.450200 ms MarkObjects: 99.286100 ms  DeleteObjects: 0.980900 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.788 ms
+	Integration:            98.551 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.034 ms
+	Total Operation Time:   100.376 ms
+Unloading 1 unused Assets / (23.7 KB). Loaded Objects now: 9045.
+Memory consumption went from 0.67 GB to 0.67 GB.
+Total: 68.590500 ms (FindLiveObjects: 0.964800 ms CreateObjectMapping: 0.411500 ms MarkObjects: 66.825800 ms  DeleteObjects: 0.064100 ms)
+
+GPU Resident Drawer created.
+Asset Pipeline Refresh (id=ac40a7d1b65df944aa2065a471fb8296): Total: 0.231 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+BAAMM!!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlayerCollision:OnCollisionEnter (UnityEngine.Collision) (at Assets/scripts/PlayerCollision.cs:11)
+UnityEngine.Physics:SendOnCollisionEnter (UnityEngine.Component,UnityEngine.Collision)
+UnityEngine.Physics:ReportContacts (Unity.Collections.NativeArray`1/ReadOnly<UnityEngine.ContactPairHeader>)
+UnityEngine.Physics:OnSceneContact (UnityEngine.PhysicsScene,intptr,int)
+
+(Filename: Assets/scripts/PlayerCollision.cs Line: 11)
+
+GPU Resident Drawer disposed.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            5.959 ms
+	Integration:            100.516 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.017 ms
+	Total Operation Time:   106.501 ms
+Unloading 1 unused Assets / (242.1 KB). Loaded Objects now: 9086.
+Memory consumption went from 0.67 GB to 0.67 GB.
+Total: 172.229400 ms (FindLiveObjects: 1.930600 ms CreateObjectMapping: 3.835500 ms MarkObjects: 165.621600 ms  DeleteObjects: 0.285700 ms)
+
+GPU Resident Drawer created.
+[Licensing::Client] Successfully resolved entitlement details
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.882 ms
+	Integration:            60.471 ms
+	Integration of assets:  0.008 ms
+	Thread Wait Time:       0.023 ms
+	Total Operation Time:   62.383 ms
+Unloading 1 unused Assets / (0.7 MB). Loaded Objects now: 9098.
+Memory consumption went from 0.67 GB to 0.67 GB.
+Total: 53.267600 ms (FindLiveObjects: 1.005700 ms CreateObjectMapping: 0.327300 ms MarkObjects: 51.577500 ms  DeleteObjects: 0.062700 ms)
+
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.762 ms
+	Integration:            59.855 ms
+	Integration of assets:  0.007 ms
+	Thread Wait Time:       0.025 ms
+	Total Operation Time:   61.649 ms
+Unloading 1 unused Assets / (414.8 KB). Loaded Objects now: 9110.
+Memory consumption went from 0.67 GB to 0.67 GB.
+Total: 52.294700 ms (FindLiveObjects: 0.876700 ms CreateObjectMapping: 0.320800 ms MarkObjects: 50.639200 ms  DeleteObjects: 0.060900 ms)
+
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+BAAMM!!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlayerCollision:OnCollisionEnter (UnityEngine.Collision) (at Assets/scripts/PlayerCollision.cs:11)
+UnityEngine.Physics:SendOnCollisionEnter (UnityEngine.Component,UnityEngine.Collision)
+UnityEngine.Physics:ReportContacts (Unity.Collections.NativeArray`1/ReadOnly<UnityEngine.ContactPairHeader>)
+UnityEngine.Physics:OnSceneContact (UnityEngine.PhysicsScene,intptr,int)
+
+(Filename: Assets/scripts/PlayerCollision.cs Line: 11)
+
+GPU Resident Drawer disposed.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.516 ms
+	Integration:            57.868 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.020 ms
+	Total Operation Time:   59.409 ms
+Unloading 1 unused Assets / (139.2 KB). Loaded Objects now: 9122.
+Memory consumption went from 0.67 GB to 0.67 GB.
+Total: 52.311500 ms (FindLiveObjects: 0.819300 ms CreateObjectMapping: 0.196200 ms MarkObjects: 50.979400 ms  DeleteObjects: 0.052800 ms)
+
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            18.477 ms
+	Integration:            178.070 ms
+	Integration of assets:  0.262 ms
+	Thread Wait Time:       -0.241 ms
+	Total Operation Time:   196.567 ms
+Unloading 1 unused Assets / (27.1 KB). Loaded Objects now: 9134.
+Memory consumption went from 0.68 GB to 0.68 GB.
+Total: 219.650400 ms (FindLiveObjects: 2.221600 ms CreateObjectMapping: 2.138300 ms MarkObjects: 213.451600 ms  DeleteObjects: 1.057900 ms)
+
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            50.397 ms
+	Integration:            190.682 ms
+	Integration of assets:  1.067 ms
+	Thread Wait Time:       -1.038 ms
+	Total Operation Time:   241.107 ms
+Unloading 1 unused Assets / (481 B). Loaded Objects now: 9146.
+Memory consumption went from 0.68 GB to 0.68 GB.
+Total: 846.322900 ms (FindLiveObjects: 9.881800 ms CreateObjectMapping: 26.663700 ms MarkObjects: 807.111700 ms  DeleteObjects: 1.953500 ms)
+
+GPU Resident Drawer created.
+[Licensing::Client] Successfully resolved entitlement details
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+Asset Pipeline Refresh (id=4384b47e9d36e6e418c57b1aea9ab1a1): Total: 0.088 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
