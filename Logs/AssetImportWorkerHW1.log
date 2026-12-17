@@ -1,22 +1,22 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hp" at "2026-12-17T09:39:28.9994953Z"
 Built from '6000.6/respin/6000.6.0f1-fa21a270ab12' branch; Version is '6000.6.0f1 (f7f8ed4d1e24) revision 16251117'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hp" at "2026-12-17T16:24:25.7531327Z"
 OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 7418 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-17T09:39:29Z
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 14532, path: "D:/UNITY/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+Date: 2026-12-17T16:24:25Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 13940, path: "D:/UNITY/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              272cf08ad22e4000a5f6ce988c281a56
-  Correlation Id:          fc2370ef0b5eb43a5f0e9863ef643f09
-  External correlation Id: 1822639872206664588
+  Session Id:              4cdd97056211423ebcd303d9b02b5cac
+  Correlation Id:          5790dd9c44ad7d995571bacb0673172f
+  External correlation Id: 6006772251495234982
   Machine Id:              peQaGL7uei7D0vrAV4wACAq1XKA=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-hp" (connect: 0.00s, validation: 0.01s, handshake: 0.18s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hp-notifications" at "2026-12-17T09:39:29.1854542Z"
-[Licensing::Module] Licensing Background thread has ended after 0.19s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-hp" (connect: 0.00s, validation: 0.00s, handshake: 0.13s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hp-notifications" at "2026-12-17T16:24:25.8870087Z"
+[Licensing::Module] Licensing Background thread has ended after 0.13s
 
 COMMAND LINE ARGUMENTS:
 D:\UNITY\Unity Hub\Editor\6000.6.0f1\Editor\Unity.exe
@@ -30,9 +30,9 @@ D:/UNITY/project/Basics
 -logFile
 Logs/AssetImportWorkerHW1.log
 -srvPort
-52125
+55478
 -parentPid
-4992
+13956
 -analyticsCloudUserId
 13469860133360
 -analyticsCloudProjectId
@@ -96,12 +96,12 @@ D:/UNITY/project/Basics
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [15064]  Target information:
+Player connection [16512]  Target information:
 
-Player connection [15064]  * "[IP] 192.168.29.13 [Port] 0 [Flags] 2 [Guid] 4243105324 [EditorId] 4243105324 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-K9I0MME) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [16512]  * "[IP] 192.168.29.13 [Port] 0 [Flags] 2 [Guid] 738637397 [EditorId] 738637397 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-K9I0MME) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [15064] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [15064] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [16512] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [16512] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 3
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -122,7 +122,7 @@ Initialising UDS system complete:
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 19.41 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 16.61 ms, found 4 plugins.
 Initialize engine version: 6000.6.0f1 (f7f8ed4d1e24)
 [EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
 [Subsystems] Discovering subsystems at path D:/UNITY/Unity Hub/Editor/6000.6.0f1/Editor/Data/Resources/UnitySubsystems
@@ -143,12 +143,12 @@ Mono path[0] = 'D:/UNITY/Unity Hub/Editor/6000.6.0f1/Editor/Data/Managed'
 Mono path[1] = 'D:/UNITY/Unity Hub/Editor/6000.6.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'D:/UNITY/Unity Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'D:/UNITY/Unity Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56508
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56272
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: D:/UNITY/Unity Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.011335 seconds.
+Registered in 0.003644 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -156,25 +156,25 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.670 seconds
-Domain Reload Profiling: 3417ms
-	BeginReloadAssembly (394ms)
-	RebuildCommonClasses (26ms)
-	RebuildNativeTypeToScriptingClass (33ms)
-	initialDomainReloadingComplete (324ms)
-	LoadAllAssembliesAndSetupDomain (963ms)
-		LoadAssemblies (392ms)
-		TypeCache.Refresh (592ms)
-			TypeCache.ScanAssembly (553ms)
-		AnalyzeDomain (3ms)
-	FinalizeReload (1677ms)
+- Finished resetting the current domain, in  1.006 seconds
+Domain Reload Profiling: 2558ms
+	BeginReloadAssembly (652ms)
+		CreateAndSetChildDomain (3ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (39ms)
+	initialDomainReloadingComplete (241ms)
+	LoadAllAssembliesAndSetupDomain (602ms)
+		LoadAssemblies (647ms)
+		TypeCache.Refresh (445ms)
+			TypeCache.ScanAssembly (422ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1007ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (4ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			BeforeProcessingInitializeOnLoad (194ms)
-			ProcessInitializeOnLoadAttributes (219ms)
-			ProcessInitializeOnLoadMethodAttributes (1001ms)
-			EditorAssembliesLoaded (5ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (157ms)
+			ProcessInitializeOnLoadAttributes (152ms)
+			ProcessInitializeOnLoadMethodAttributes (557ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -188,65 +188,46 @@ Import Worker Mode flag is 0x00
 Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Begin MonoManager ReloadAssembly
 Duplicate assembly 'System.Collections.Immutable.FSR.dll' with different versions detected, using 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.FSR.dll, AssemblyName=System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Assets/FastScriptReload/Plugins/Roslyn/2021+/System.Collections.Immutable.dll, AssemblyName=System.Collections.Immutable, Version=1.2.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 7.58 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 2.49 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 3.33 ms, found 4 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  5.054 seconds
-Domain Reload Profiling: 7228ms
+- Finished resetting the current domain, in  4.357 seconds
+Domain Reload Profiling: 7350ms
 	BeginReloadAssembly (402ms)
-		DisableScriptedObjects (20ms)
-		CreateAndSetChildDomain (64ms)
-	RebuildCommonClasses (21ms)
-	RebuildNativeTypeToScriptingClass (28ms)
-	initialDomainReloadingComplete (175ms)
-	LoadAllAssembliesAndSetupDomain (1544ms)
-		LoadAssemblies (882ms)
-		TypeCache.Refresh (503ms)
-			TypeCache.ScanAssembly (473ms)
-		AnalyzeDomain (131ms)
-			BuildScriptInfoCaches (120ms)
-			ResolveRequiredComponents (8ms)
-	FinalizeReload (5058ms)
+		DisableScriptedObjects (19ms)
+		CreateAndSetChildDomain (61ms)
+	RebuildCommonClasses (16ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (188ms)
+	LoadAllAssembliesAndSetupDomain (2359ms)
+		LoadAssemblies (1064ms)
+		TypeCache.Refresh (1015ms)
+			TypeCache.ScanAssembly (976ms)
+		AnalyzeDomain (158ms)
+			BuildScriptInfoCaches (136ms)
+			ResolveRequiredComponents (17ms)
+	FinalizeReload (4358ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (4ms)
+			LogAssemblyErrors (6ms)
 			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (328ms)
-			ProcessInitializeOnLoadAttributes (3790ms)
-			ProcessInitializeOnLoadMethodAttributes (168ms)
-			AfterProcessingInitializeOnLoad (6ms)
-			EditorAssembliesLoaded (4ms)
-		AwakeInstancesAfterBackupRestoration (15ms)
+			BeforeProcessingInitializeOnLoad (309ms)
+			ProcessInitializeOnLoadAttributes (3198ms)
+			ProcessInitializeOnLoadMethodAttributes (129ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
 AcceleratorClientConnectionCallback - disconnected - :0
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
-Refreshing native plugins compatible for Editor in 2.14 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 2.43 ms, found 4 plugins.
 Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6683 unused Assets / (11.3 MB). Loaded Objects now: 7551.
-Memory consumption went from 370.5 MB to 359.2 MB.
-Total: 19.254900 ms (FindLiveObjects: 2.510300 ms CreateObjectMapping: 1.550000 ms MarkObjects: 8.676700 ms  DeleteObjects: 6.209900 ms)
+Unloading 6683 unused Assets / (13.5 MB). Loaded Objects now: 7551.
+Memory consumption went from 370.6 MB to 357.1 MB.
+Total: 16.792200 ms (FindLiveObjects: 0.884400 ms CreateObjectMapping: 1.197800 ms MarkObjects: 8.197900 ms  DeleteObjects: 6.250600 ms)
 
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 3.37 ms, found 4 plugins.
-Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 60 unused Assets / (5.4 MB). Loaded Objects now: 7551.
-Memory consumption went from 362.7 MB to 357.3 MB.
-Total: 49.662100 ms (FindLiveObjects: 1.351600 ms CreateObjectMapping: 0.944300 ms MarkObjects: 42.508300 ms  DeleteObjects: 4.236000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-17T09:41:45.833531Z
-  Time since last request: 4623.94587659999979 seconds.
-  importAddress: GUID: 676538d14e88155429f2a8a0c154e9c7 - Path: Assets/prefaps/object.prefab - Importer: PreviewImporter
-Importing 'GUID: 676538d14e88155429f2a8a0c154e9c7 - Path: Assets/prefaps/object.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 676538d14e88155429f2a8a0c154e9c7' -> (Import Result ID: '2cf1f43bea9b0f791613b45dd1b5e054') in 1.046 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a1f368487e134026f024eba2c2fba09d DependenciesID=a95c4432bdbce9ee760d5dc435455cbc StaticDependenciesID=041c7e5e73470f80904aa409b22c3588 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
